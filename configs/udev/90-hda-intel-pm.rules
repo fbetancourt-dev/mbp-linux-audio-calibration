@@ -1,0 +1,1 @@
+ACTION=="add|change", SUBSYSTEM=="pci", KERNEL=="0000:00:1b.0", ATTR{power/control}="on"
